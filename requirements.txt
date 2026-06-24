@@ -6,6 +6,9 @@ pytest-asyncio
 
 httpx
 
+streamlit
+requests
+
 black
 ruff
 
